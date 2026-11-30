@@ -1061,6 +1061,16 @@ export function TemplateDesigner({ open, onClose, onSubmit, brokerages, mode = "
               <div className="absolute inset-0 pointer-events-none" style={{ backgroundColor: curOverlayColor }} />
             )}
 
+            {/* Center alignment guides — editor only, never part of the printed output */}
+            <div
+              className="pointer-events-none absolute left-1/2 top-0 bottom-0 z-30"
+              style={{ borderLeft: "1px dashed rgba(236,72,153,0.55)" }}
+            />
+            <div
+              className="pointer-events-none absolute top-1/2 left-0 right-0 z-30"
+              style={{ borderTop: "1px dashed rgba(236,72,153,0.55)" }}
+            />
+
             {/* Elements */}
             {curElements.map((el) => {
               const isEditing = editingId === el.id;
