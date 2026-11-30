@@ -1063,12 +1063,12 @@ export function TemplateDesigner({ open, onClose, onSubmit, brokerages, mode = "
 
             {/* Center alignment guides — editor only, never part of the printed output */}
             <div
-              className="pointer-events-none absolute left-1/2 top-0 bottom-0 z-30"
-              style={{ borderLeft: "1px dashed rgba(236,72,153,0.55)" }}
+              className="pointer-events-none absolute left-1/2 top-0 bottom-0 z-50"
+              style={{ borderLeft: "2px dashed #ec4899", transform: "translateX(-1px)", opacity: 0.9 }}
             />
             <div
-              className="pointer-events-none absolute top-1/2 left-0 right-0 z-30"
-              style={{ borderTop: "1px dashed rgba(236,72,153,0.55)" }}
+              className="pointer-events-none absolute top-1/2 left-0 right-0 z-50"
+              style={{ borderTop: "2px dashed #ec4899", transform: "translateY(-1px)", opacity: 0.9 }}
             />
 
             {/* Elements */}
